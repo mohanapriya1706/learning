@@ -1,0 +1,1 @@
+alert("hello! I am alert from javascript file.");
